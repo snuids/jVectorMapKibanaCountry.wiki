@@ -9,7 +9,7 @@ Simply unzip the content in the plugin folder of Kibana. The aggregation key mus
 
 # Visualization picker
 
-![](http://www.pi2s.be/Kibana/kiba1.jpg)
+![](http://www.pi2s.be/Kibana/kiba1a.jpg)
 
 # Visualization
 
