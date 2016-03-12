@@ -13,9 +13,9 @@ Simply unzip the content in the plugin folder of Kibana. The aggregation key mus
 
 # Visualization
 
-![](http://www.pi2s.be/Kibana/kiba2.jpg)
+![](http://www.pi2s.be/Kibana/kiba3.jpg)
 
 # Visualization Customization
 
-![](http://www.pi2s.be/Kibana/kiba3.jpg)
+![](http://www.pi2s.be/Kibana/kiba2.jpg)
 
