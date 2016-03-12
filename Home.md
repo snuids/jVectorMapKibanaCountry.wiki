@@ -3,6 +3,10 @@ Maps provided by: http://jvectormap.com/ are not free of charge for commercial p
 Many thanks to Tim Roes for his brilliant [Kibana Tutorials](https://www.timroes.de/2015/02/07/kibana-4-tutorial-part-1-introduction/).<br/>
 Thanks also to Dave Troy for the [geohash routines](https://github.com/davetroy/geohash-js).
 
+# Installation / Usage
+
+Simply unzip the content in the plugin folder of Kibana. The aggregation key must match the country code as defined in jVectorMap. (US=United States, GB=Great Britain e.t.c.)
+
 # Visualization picker
 
 ![](http://www.pi2s.be/Kibana/kiba1.jpg)
