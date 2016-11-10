@@ -1,4 +1,7 @@
 An offline country code map visualizer for Kibana 4.4 based on jVector Map.<br/>
+
+Version for Kibana 5.0 here https://github.com/snuids/Elastic-5.0-Country-Map-Visualizer
+
 Maps provided by: http://jvectormap.com/ are not free of charge for commercial products.<br/>
 Many thanks to Tim Roes for his brilliant [Kibana Tutorials](https://www.timroes.de/2015/02/07/kibana-4-tutorial-part-1-introduction/).<br/>
 
